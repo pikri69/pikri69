@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.svg" alt="banner" />
+</p>
+
 <h1 align="center">pikri69</h1>
 
 <p align="center">
@@ -18,7 +22,7 @@
 
 - **[UnnamedMD](https://github.com/pikri69/UnnamedMD)** - WhatsApp bot (`Node.js`, `Baileys`)
 - **[pikri69.vercel.app](https://pikri69.vercel.app)** - REST API (`Node.js`, `Vercel`)
-- **[simple-snake](https://pikri69.github.io/simple-snake)** — HTML Snake (`HTML5`, `JS`)
+- **[simple-snake](https://pikri69.github.io/simple-snake)** — HTML Snake (`HTML`, `JS`)
 
 ---
 
