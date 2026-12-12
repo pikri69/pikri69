@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="pikri69" />
+  <img src="./assets/banner.svg?v=2" alt="pikri69" />
 </p>
 
 <p align="center">
