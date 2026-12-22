@@ -24,7 +24,7 @@
 
 - **[UnnamedMD](https://github.com/pikri69/UnnamedMD)** - WhatsApp bot (`Node.js`, `Baileys`)
 - **[pikri69.vercel.app](https://pikri69.vercel.app)** - REST API (`Node.js`, `Vercel`)
-- **[simple-snake](https://pikri69.github.io/simple-snake)** — HTML Snake (`HTML`, `JS`)
+- **[hear-rs](https://github.com/pikri69/hear-rs)** - Terminal audio player & metadata viewer (`Rust`, `Symphonia`)
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pikri69&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
